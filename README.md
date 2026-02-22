@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Md. Nayan Islam 👋
 
-<!--
-**IamNayanIslam/iamnayanislam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a passionate Web Developer with expertise in React, JavaScript, TypeScript, and Tailwind CSS.
 
-Here are some ideas to get you started:
+* 🛠️ I'm currently working on an Office Management Application clone.
+* 🌱 I'm currently mastering TypeScript with React and Redux Toolkit.
+* 💬 Ask me about JavaScript, React, or anything web-related.
+* 📫 How to reach me: iamnayanislam@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* **Languages:** JavaScript, TypeScript, HTML, CSS
+* **Libraries/Frameworks:** React.js, Redux Toolkit, Tailwind CSS
+* **Database/Backend:** Supabase, PostgreSQL
+* **Version Control:** Git, GitHub
+
+## Projects
+
+* **[Tasbih Pro](https://github.com/IamNayanIslam/advanced-counter-app):** An advanced PWA dhikr counter with dynamic themes and prayer times.
+* **[Job Portal](https://github.com/IamNayanIslam/halal-jibika/tree/main):** A role-based management system for Employees, HR, and CEOs.
+
+## Connect with Me
+
+* [LinkedIn](https://www.linkedin.com/in/iamnayanislam/)
