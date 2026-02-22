@@ -17,7 +17,7 @@ I'm a passionate Web Developer with expertise in React, JavaScript, TypeScript, 
 ## Projects
 
 * **[Tasbih Pro](https://github.com/IamNayanIslam/advanced-counter-app):** An advanced PWA dhikr counter with dynamic themes and prayer times.
-* **[Job Portal](https://github.com/IamNayanIslam/halal-jibika/tree/main):** A role-based management system for Employees, HR, and CEOs.
+* **[Job Portal](https://github.com/IamNayanIslam/halal-jibika/tree/main):** A streamlined job board featuring Google & GitHub authentication. Users can browse listed jobs, post new opportunities, and manage their listings with a simple, intuitive interface.
 
 ## Connect with Me
 
